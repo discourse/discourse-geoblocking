@@ -5,3 +5,13 @@
 # https://translate.discourse.org/
 
 sv:
+  site_settings:
+    geoblocking_enabled: "Begränsa åtkomsten till innehåll utifrån användarens geografiska plats"
+    geoblocking_blocked_redirect: "Omdirigera blockerade förfrågningar till den här webbadressen. Om fältet lämnas tomt visas en felsida"
+    geoblocking_blocked_countries: "Lista över landskoder (ISO 3166) som blockeras"
+    geoblocking_allowed_countries: "Lista över landskoder (ISO 3166) som tillåts. Om listan innehåller minst ett värde ignoreras geoblocking_blocked_countries och geoblocking_blocked_geoname_ids"
+    geoblocking_blocked_geoname_ids: "Lista över blockerade Geoname-ID:n"
+    geoblocking_allowed_geoname_ids: "Lista över tillåtna Geoname-ID:n. Om listan innehåller minst ett värde ignoreras geoblocking_blocked_countries och geoblocking_blocked_geoname_ids"
+    geoblocking_allowed_paths: "Lista över URL:er som alltid tillåts, oavsett användarens geografiska plats. Format: inledande snedstreck läggs till automatiskt, exakt matchning."
+  geoblocking:
+    blocked: "Åtkomst nekad på grund av geografisk plats."
